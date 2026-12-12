@@ -55,8 +55,8 @@ filtering for names with at least 8 drawings. Training on the 122-name classific
 proved difficult because many classes had so little data that the model was unable to
 generalize to new drawings of known subjects. The final model we trained was on the 23-group
 classification task, and all further comparison of models and analysis of model performance
-will be done on that 23-group task. The appendix of the blog post contains more details on the
-performance of the 7-class and 122-name classification tasks.
+will be done on that 23-group task. The Appendix page has more detail on the
+7-class and 122-name classification tasks.
 """
 )
 
