@@ -1,0 +1,31 @@
+# Dashboard deploy: ship the app and the files it reads.
+# Everything else in this workspace stays local.
+*
+
+!.gitignore
+!requirements.txt
+!.streamlit/
+!.streamlit/**
+
+!dashboard/
+!dashboard/**
+!dashboard/**/
+
+dashboard/scripts/
+dashboard/**/__pycache__/
+**/__pycache__/
+**/*.pyc
+**/*Zone.Identifier
+
+!data/
+!data/test.jsonl
+!data/train.jsonl
+!data/processed/
+!data/processed/**
+
+!experiments/
+!experiments/asciitune_category2_analysis_exports.zip
+!experiments/asciieval_category2/
+!experiments/asciieval_category2/renders/
+!experiments/asciieval_category2/renders/224/
+!experiments/asciieval_category2/renders/224/**

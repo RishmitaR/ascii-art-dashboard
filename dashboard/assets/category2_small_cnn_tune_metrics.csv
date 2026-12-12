@@ -1,0 +1,2 @@
+model,run,accuracy,macro_precision,macro_recall,macro_f1,groups_with_zero_correct,best_epoch
+small_cnn,asciitune,0.35724533715925394,0.2904010054689288,0.27177386250628094,0.2702465622225676,5,17

@@ -1,0 +1,2 @@
+model,run,accuracy,macro_precision,macro_recall,macro_f1,groups_with_zero_correct
+character_only,asciitune,0.3802008608321377,0.285381369992838,0.2755857492183761,0.27041150582632345,4

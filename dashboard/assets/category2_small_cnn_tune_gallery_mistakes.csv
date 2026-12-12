@@ -1,0 +1,9 @@
+id,true_name,pred_name,confidence
+2836,plant,object,0.9995455
+3295,transportation,character,0.99894935
+2545,object,plant,0.99875903
+79,activity,transportation,0.989935
+2786,plant,activity,0.9878721
+2087,nature,occupation,0.9826706
+2718,building,transportation,0.9783115
+2781,building,electronics,0.9750574

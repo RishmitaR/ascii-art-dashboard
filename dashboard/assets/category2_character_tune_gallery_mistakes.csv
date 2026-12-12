@@ -1,0 +1,9 @@
+id,true_name,pred_name,confidence
+2716,place,furniture,0.9536997
+2213,object,building,0.8851021
+1731,event,building,0.7982939
+2346,object,nature,0.79169935
+2702,place,building,0.78916717
+3191,sports,object,0.7591548
+1945,instrument,object,0.7391027
+3482,transportation,electronics,0.725169
